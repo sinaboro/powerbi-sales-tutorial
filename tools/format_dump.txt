@@ -1,0 +1,422 @@
+﻿################ PAGE 전체현황
+=== shape  x=0 y=0 w=1280 h=16
+  shape : tileShape=\u0027rectangle\u0027
+  rotation : shapeAngle=0L
+  fill {default} : fillColor=Theme2(-0.5)
+  outline : show=false
+=== textbox  x=28 y=16 w=194 h=52
+  general : paragraphs={"textRuns":[{"value":"매출분석","textStyle":{"fontWeight":"bold","fontSize":"20pt","color":"#000000"}}]}
+  background : show=false
+=== pageNavigator  x=280 y=28 w=317 h=55
+  pages {ReportSection80c075a7998fcef4e74c} : showPage=false
+  pages {ReportSection60b7a0d5dea089355b10} : showPage=false
+  pages {ReportSectionecde882fa364af3925e5} : showPage=false
+  pages {ReportSection47024ab82e2523bf61ef} : showPage=false
+  pages {ReportSection03ff61488ebcaff7aad0} : showPage=false
+  pages {ReportSection4cdf73bd1e3809af4aee} : showPage=false
+  pages {3985a885916ee28b8021} : showPage=false
+  pages {3b050e4347be60cce746} : showPage=false
+  pages {d72f782aa22ec904e6ee} : showPage=false
+  pages {7b33cd3202d56944186a} : showPage=false
+  pages {399b73a59d9a2de50956} : showPage=false
+  pages {ReportSection066c30b69758c874bcd4} : showPage=false
+  pages {a6494a56e6d7917a2bde} : showPage=false
+  pages {bdb17d6016b6246d0965} : showPage=false
+  pages {2e87b72a90e642032805} : showPage=false
+  pages {ed7a5b824357323aa289} : showPage=false
+  pages {31a297eba3007bc906a9} : showPage=false
+  pages {5691ad06420004513e0d} : showPage=false
+  pages {d1ca358516c9f8ae64d3} : showPage=false
+  pages {e8a2cd70e6c70294470d} : showPage=false
+  pages {89694a77c224817b5681} : showPage=false
+  pages {c1ed92f6114b3f42c007} : showPage=false
+=== slicer  x=776 y=28 w=310 h=69
+  [field] Values: DimDate.Date
+  data : mode=\u0027Between\u0027
+  date : textSize=10D
+  general : responsive=false
+  slider : color=Theme2(-0.5)
+  header : show=false
+  border : show=true; color=Theme0(-0.3); radius=0D
+=== slicer  x=1106 y=29 w=162 h=69
+  [field] Values: DimDate.연도
+  data : mode=\u0027Dropdown\u0027
+  date : textSize=10D
+  general : responsive=true
+  selection : selectAllCheckboxEnabled=true
+  header : textSize=10D
+  border : show=true; color=Theme0(-0.3)
+=== card  x=14 y=111 w=218 h=88
+  [field] Values: _측정값.총매출금액
+  labels : fontSize=18D; labelDisplayUnits=1D; fontFamily=\u0027\u0027\u0027Segoe UI Bold\u0027\u0027, wf_segoe-ui_bold, helvetica, arial, sans-serif\u0027
+  categoryLabels : bold=false; fontSize=14D
+  border : show=true; radius=10D; color=Theme0(-0.3)
+=== card  x=247 y=111 w=192 h=88
+  [field] Values: _측정값.매출이익률
+  labels : fontSize=18D; labelDisplayUnits=1D; fontFamily=\u0027\u0027\u0027Segoe UI Bold\u0027\u0027, wf_segoe-ui_bold, helvetica, arial, sans-serif\u0027
+  categoryLabels : bold=false; fontSize=14D
+  border : show=true; radius=10D; color=Theme0(-0.3)
+=== textbox  x=461 y=111 w=809 h=88
+  values {TemplateIdColumnRole} : expr=22000L
+  values {V3} : expr=20000L
+  values {V1} : expr=20000L
+  values {V2} : expr=20000L; formatString=\u0027#,##0.00%;-#,##0.00%;0.00%\u0027
+  values {TemplateIdColumnRole (1)} : expr=20000L
+  values {V4} : expr=17000L
+  values {V5} : expr=17000L
+  values {V6} : expr=17000L
+  values {V7} : expr=17000L
+  values {V9} : expr=17000L
+  values {V8} : expr=17000L
+  values {V11} : expr=17000L
+  values {V16} : expr=17000L
+  values {V15} : expr=17000L
+  values {V17} : expr=17000L; formatString=\u0027#,###;-#,###;0\u0027
+  values {TemplateIdColumnRole (2)} : expr=17000L
+  values {V1 (1)} : expr=45000L
+  values {V2 (1)} : expr=45000L
+  values {V3 (1)} : expr=45000L
+  values {V4 (1)} : expr=45000L; formatString=\u0027#,0\u0027
+  values {V5 (1)} : expr=45000L
+  values {V6 (1)} : expr=45000L
+  values {TemplateIdColumnRole (3)} : expr=45000L
+  values {V1 (2)} : expr=10000L; formatString=\u0027#,0\u0027
+  values {V2 (2)} : expr=10000L
+  values {V4 (2)} : expr=10000L
+  values {V5 (2)} : expr=10000L; formatString=\u0027#,##0.00%;-#,##0.00%;0.00%\u0027
+  values {V3 (2)} : expr=10000L; formatString=\u0027#,0\u0027
+  values {TemplateIdColumnRole (4)} : expr=10000L
+  values {V4 (3)} : expr=43000L
+  values {V5 (3)} : expr=43000L; formatString=\u0027#,0\u0027
+  values {V6 (2)} : expr=43000L
+  values {V7 (1)} : expr=43000L; formatString=\u0027#,0\u0027
+  values {V9 (1)} : expr=43000L; formatString=\u0027#,0\u0027
+  values {V8 (1)} : expr=43000L
+  values {V11 (1)} : expr=43000L
+  values {V15 (1)} : expr=43000L
+  values {V16 (1)} : expr=43000L; formatString=\u0027#,0\u0027
+  values {V17 (1)} : expr=43000L; formatString=\u0027#,###;-#,###;0\u0027
+  values {TemplateIdColumnRole (5)} : expr=43000L
+  values {V1 (3)} : expr=56000L
+  values {V3 (3)} : expr=56000L; formatString=\u0027#,0\u0027
+  values {V8 (2)} : expr=56000L
+  values {V9 (2)} : expr=56000L; formatString=\u0027#,0\u0027
+  values {V12} : expr=56000L
+  values {V13} : expr=56000L; formatString=\u0027#,0\u0027
+  values {V16 (2)} : expr=56000L; formatString=\u0027#,###;-#,###;0\u0027
+  values {V17 (2)} : expr=56000L; formatString=\u0027#,0\u0027
+  values {V18} : expr=56000L; formatString=\u0027#,0\u0027
+  values {V5 (4)} : expr=56000L
+  values {V10} : expr=56000L
+  values {V14} : expr=56000L
+  values {V19} : expr=56000L
+  values {V20} : expr=56000L
+  values {V7 (2)} : expr=56000L
+  values {V11 (2)} : expr=56000L
+  values {V15 (2)} : expr=56000L
+  values {V21} : expr=56000L
+  values {V22} : expr=56000L
+  values {TemplateIdColumnRole (6)} : expr=56000L
+  general : paragraphs=22001L
+=== lineStackedColumnComboChart  x=6 y=213 w=433 h=500
+  [field] Category: DimDate.연도
+  [field] Series: 분류.분류명
+  [field] Y: _측정값.총매출금액
+  [field] Y2: _측정값.매출이익률
+  legend : show=true
+  labels : show=true; labelDisplayUnits=1D; enableBackground=true; showAll=true; backgroundTransparency=90L
+  labels {분류명} : showSeries=false
+  labels {분류명} : showSeries=false
+  labels {분류명} : showSeries=false
+  labels {분류명} : showSeries=false
+  labels {분류명} : showSeries=false
+  labels {분류명} : showSeries=false
+  labels {판매.매출이익률} : labelDisplayUnits=1D; backgroundColor=Theme0(0); backgroundTransparency=30L
+  valueAxis : showAxisTitle=false; show=true; labelDisplayUnits=1D; secShow=true; secEnd=0.554D
+  categoryAxis : showAxisTitle=false; preferredCategoryWidth=30D; fontSize=12D
+  lineStyles : showMarker=true; markerColor=Theme9(0); markerShape=\u0027diamond\u0027; areaShow=false
+  totals : show=true
+  dataPoint {판매.매출이익률} : fill=Theme1(0)
+  title : text=\u0027연도별\u0027; fontColor=Theme1(0.2); background=null; alignment=\u0027center\u0027; fontFamily=\u0027\u0027\u0027Segoe UI Bold\u0027\u0027, wf_segoe-ui_bold, helvetica, arial, sans-serif\u0027; bold=true; fontSize=12D
+  border : show=true; color=Theme0(-0.3); radius=10D
+=== barChart  x=450 y=214 w=444 h=239
+  [field] Category: 분류.분류명
+  [field] Y: _측정값.총매출금액
+  legend : show=true
+  labels : show=true; labelDisplayUnits=1D; enableBackground=true; showAll=true; backgroundTransparency=90L
+  labels {분류명} : showSeries=false
+  labels {분류명} : showSeries=false
+  labels {분류명} : showSeries=false
+  labels {분류명} : showSeries=false
+  labels {분류명} : showSeries=false
+  labels {분류명} : showSeries=false
+  valueAxis : showAxisTitle=false; show=false; labelDisplayUnits=1000000D
+  categoryAxis : showAxisTitle=false; preferredCategoryWidth=30D; maxMarginFactor=25L; concatenateLabels=true; fontSize=12D
+  totals : show=true
+  title : text=\u0027분류별\u0027; fontColor=Theme1(0.2); background=null; alignment=\u0027center\u0027; fontFamily=\u0027\u0027\u0027Segoe UI Bold\u0027\u0027, wf_segoe-ui_bold, helvetica, arial, sans-serif\u0027; bold=true; fontSize=12D
+  border : show=true; color=Theme0(-0.3); radius=10D
+=== donutChart  x=904 y=214 w=365 h=239
+  [field] Category: 채널.채널명
+  [field] Y: _측정값.총매출금액
+  legend : show=false
+  labels : labelDisplayUnits=1000000D; labelStyle=\u0027Category, percent of total\u0027; show=true; fontSize=12D
+  title : text=\u0027채널별\u0027; titleWrap=true; fontColor=Theme1(0.2); background=null; alignment=\u0027center\u0027; bold=true; fontFamily=\u0027\u0027\u0027Segoe UI Bold\u0027\u0027, wf_segoe-ui_bold, helvetica, arial, sans-serif\u0027; fontSize=12D
+  border : show=true; color=Theme0(-0.3); radius=10D
+  background : show=true; transparency=0D
+=== lineChart  x=450 y=463 w=821 h=250
+  [field] Category: DimDate.월
+  [field] Series: DimDate.연도
+  [field] Y: _측정값.총매출금액
+  legend : show=true
+  valueAxis : showAxisTitle=false; show=true; labelDisplayUnits=1000000D
+  categoryAxis : showAxisTitle=false; preferredCategoryWidth=30D; maxMarginFactor=25L; fontSize=12D; bold=true
+  lineStyles : showMarker=true
+  title : text=\u0027매출추이\u0027; fontColor=Theme1(0.2); background=null; alignment=\u0027center\u0027; fontFamily=\u0027\u0027\u0027Segoe UI Bold\u0027\u0027, wf_segoe-ui_bold, helvetica, arial, sans-serif\u0027; fontSize=12D; bold=true
+  border : show=true; color=Theme0(-0.3); radius=10D
+################ PAGE 전월대비
+=== shape  x=0 y=0 w=1280 h=16
+  shape : tileShape=\u0027rectangle\u0027
+  rotation : shapeAngle=0L
+  fill {default} : fillColor=Theme2(-0.5)
+  outline : show=false
+=== textbox  x=30 y=27 w=194 h=52
+  general : paragraphs={"textRuns":[{"value":"매출분석","textStyle":{"fontWeight":"bold","fontSize":"20pt","color":"#000000"}}]}
+  background : show=false
+=== slicer  x=783 y=28 w=172 h=70
+  [field] Values: DimDate.연도
+  data : mode=\u0027Dropdown\u0027
+  date : textSize=10D
+  general : responsive=true; filter=\u00272024\u0027
+  selection : selectAllCheckboxEnabled=true
+  header : textSize=10D
+  border : show=true; color=Theme0(-0.3)
+=== slicer  x=964 y=28 w=146 h=70
+  [field] Values: DimDate.월
+  data : mode=\u0027Dropdown\u0027
+  date : textSize=10D
+  general : responsive=true; filter=\u002710\u0027
+  selection : selectAllCheckboxEnabled=true
+  header : textSize=10D
+  border : show=true; color=Theme0(-0.3)
+=== clusteredBarChart  x=10 y=252 w=400 h=452
+  [field] Category: 거래처.거래처명
+  [field] Y: _측정값.총매출금액 as 당월매출
+  legend : show=true; showTitle=false
+  labels : show=true; labelDisplayUnits=1D; enableBackground=true; showAll=true; backgroundTransparency=90L
+  labels {분류명} : showSeries=false
+  labels {분류명} : showSeries=false
+  labels {분류명} : showSeries=false
+  labels {분류명} : showSeries=false
+  labels {분류명} : showSeries=false
+  labels {분류명} : showSeries=false
+  valueAxis : showAxisTitle=false; show=false; labelDisplayUnits=1000000D
+  categoryAxis : showAxisTitle=false; preferredCategoryWidth=30D; maxMarginFactor=25L; concatenateLabels=true
+  title : text=\u0027거래처별\u0027; fontColor=Theme1(0.2); background=null; alignment=\u0027center\u0027; fontFamily=\u0027\u0027\u0027Segoe UI Bold\u0027\u0027, wf_segoe-ui_bold, helvetica, arial, sans-serif\u0027; bold=true; fontSize=12D
+  border : show=true; color=Theme0(-0.3); radius=10D
+=== clusteredBarChart  x=442 y=252 w=400 h=452
+  [field] Category: 분류.분류명
+  [field] Y: _측정값.총매출금액 as 당월매출
+  legend : show=true; showTitle=false
+  labels : show=true; labelDisplayUnits=1D; enableBackground=true; showAll=true; backgroundTransparency=90L
+  labels {분류명} : showSeries=false
+  labels {분류명} : showSeries=false
+  labels {분류명} : showSeries=false
+  labels {분류명} : showSeries=false
+  labels {분류명} : showSeries=false
+  labels {분류명} : showSeries=false
+  valueAxis : showAxisTitle=false; show=false; labelDisplayUnits=1000000D
+  categoryAxis : showAxisTitle=false; preferredCategoryWidth=30D; maxMarginFactor=25L; concatenateLabels=true
+  title : text=\u0027분류별\u0027; fontColor=Theme1(0.2); background=null; alignment=\u0027center\u0027; fontFamily=\u0027\u0027\u0027Segoe UI Bold\u0027\u0027, wf_segoe-ui_bold, helvetica, arial, sans-serif\u0027; bold=true; fontSize=12D
+  border : show=true; color=Theme0(-0.3); radius=10D
+=== clusteredBarChart  x=869 y=252 w=400 h=452
+  [field] Category: 제품분류.제품분류명
+  [field] Y: _측정값.총매출금액 as 당월매출
+  legend : show=true; showTitle=false
+  labels : show=true; labelDisplayUnits=1D; enableBackground=true; showAll=true; backgroundTransparency=90L
+  labels {분류명} : showSeries=false
+  labels {분류명} : showSeries=false
+  labels {분류명} : showSeries=false
+  labels {분류명} : showSeries=false
+  labels {분류명} : showSeries=false
+  labels {분류명} : showSeries=false
+  valueAxis : showAxisTitle=false; show=false; labelDisplayUnits=1000000D
+  categoryAxis : showAxisTitle=false; preferredCategoryWidth=30D; maxMarginFactor=25L; concatenateLabels=true
+  title : text=\u0027분류별\u0027; fontColor=Theme1(0.2); background=null; alignment=\u0027center\u0027; fontFamily=\u0027\u0027\u0027Segoe UI Bold\u0027\u0027, wf_segoe-ui_bold, helvetica, arial, sans-serif\u0027; bold=true; fontSize=12D
+  border : show=true; color=Theme0(-0.3); radius=10D
+################ PAGE 지역별
+=== shape  x=0 y=0 w=1280 h=16
+  shape : tileShape=\u0027rectangle\u0027
+  rotation : shapeAngle=0L
+  fill {default} : fillColor=Theme2(-0.5)
+  outline : show=false
+=== textbox  x=19 y=22 w=218 h=52
+  general : paragraphs={"textRuns":[{"value":"지역별 매출","textStyle":{"fontWeight":"bold","fontSize":"20pt","color":"#000000"}}]}
+  background : show=false
+=== slicer  x=429 y=22 w=506 h=70
+  [field] Values: 채널.채널명
+  data : mode=\u0027Basic\u0027
+  date : textSize=10D
+  general : responsive=true; orientation=1D
+  selection : selectAllCheckboxEnabled=true
+  header : show=false
+  items : bold=true
+  border : show=true; color=Theme0(-0.3)
+=== slicer  x=953 y=22 w=174 h=70
+  [field] Values: DimDate.연도
+  data : mode=\u0027Dropdown\u0027
+  date : textSize=10D
+  general : responsive=true
+  selection : selectAllCheckboxEnabled=true
+  header : textSize=10D
+  border : show=true; color=Theme0(-0.3)
+=== slicer  x=1133 y=22 w=137 h=70
+  [field] Values: DimDate.월
+  data : mode=\u0027Dropdown\u0027
+  date : textSize=10D
+  general : responsive=true
+  selection : selectAllCheckboxEnabled=true
+  header : textSize=10D
+  border : show=true; color=Theme0(-0.3)
+=== multiRowCard  x=14 y=106 w=248 h=230
+  [field] Values: _측정값.총수량, _측정값.총매출금액, _측정값.매출이익률, _측정값.주문건수
+  card : barColor=Theme2(-0.5); barWeight=5D
+  dataLabels : bold=true; fontSize=14D; color=Theme2(-0.25); italic=false
+  categoryLabels : italic=true
+  background : transparency=0D
+  border : show=true; color=Theme0(-0.2); radius=10D
+=== map  x=299 y=106 w=500 h=329
+  [field] Category: 거래처.구군시
+  [field] Series: 거래처.시도_Map
+  [field] Size: _측정값.총매출금액
+  [field] Tooltips: Min(거래처.시도), Min(거래처.구군시)
+  bubbles : bubbleSize=-5L
+  mapStyles : mapTheme=\u0027road\u0027
+  legend : show=false
+  title : text=\u0027지역별\u0027; fontColor=Theme1(0.2); background=null; alignment=\u0027center\u0027; fontFamily=\u0027\u0027\u0027Segoe UI Bold\u0027\u0027, wf_segoe-ui_bold, helvetica, arial, sans-serif\u0027; bold=true; fontSize=12D
+  divider : show=true; color=Theme0(-0.2)
+  border : show=true; color=Theme0(-0.2); radius=10D
+  visualTooltip : type=\u0027Default\u0027
+=== shapeMap  x=813 y=106 w=463 h=329
+  [field] Category: 거래처.시도
+  [field] Value: _측정값.총매출금액
+  shape : map=\u0027packaged\u0027; projectionEnum=\u0027albersUsa\u0027
+  dataPoint : fillRule=\u0027minColor\u0027
+  title : text=\u0027시도별\u0027; fontFamily=\u0027\u0027\u0027Segoe UI Bold\u0027\u0027, wf_segoe-ui_bold, helvetica, arial, sans-serif\u0027; fontSize=12D; bold=true; fontColor=Theme1(0.2); alignment=\u0027center\u0027
+  border : show=true; radius=10D; color=Theme0(-0.2)
+  visualTooltip : type=\u0027Default\u0027
+=== slicer  x=7 y=350 w=275 h=357
+  [field] Values: 거래처.시도
+  data : mode=\u0027Basic\u0027
+  general : orientation=1D
+  header : show=false
+  items : bold=true
+  border : show=true; color=Theme0(-0.2)
+  padding : left=0D; right=0D
+=== treemap  x=299 y=457 w=482 h=263
+  [field] Group: 거래처.거래처명
+  [field] Values: _측정값.총매출금액
+  legend : show=false
+  labels : show=true
+  title : text=\u0027거래저별\u0027; fontColor=Theme1(0.2); background=null; alignment=\u0027center\u0027; fontFamily=\u0027\u0027\u0027Segoe UI Bold\u0027\u0027, wf_segoe-ui_bold, helvetica, arial, sans-serif\u0027; bold=true; fontSize=12D
+  divider : show=true; color=Theme0(-0.2)
+  border : show=true; color=Theme0(-0.2); radius=10D
+  visualTooltip : type=\u0027Default\u0027
+=== tableEx  x=813 y=457 w=457 h=250
+  [field] Values: 거래처.거래처명, _측정값.총수량, _측정값.총매출금액, Divide(_측정값.총매출금액, ScopedEval(_측정값.총매출금액, [])) as 비율
+  grid : textSize=12D
+  columnWidth {거래처.거래처명} : value=109.6938822934791D
+  columnWidth {판매.총매출금액} : value=143.0847797176502D
+  columnWidth {Divide(판매.총매출금액, ScopedEval(판매.총매출금액, []))} : value=95.34535800003174D
+  columnWidth {판매.총수량} : value=75.80728005885582D
+  columnWidth {_측정값.총수량} : value=61D
+  columnWidth {_측정값.총매출금액} : value=125D
+  columnWidth {Divide(_측정값.총매출금액, ScopedEval(_측정값.총매출금액, []))} : value=127D
+  columnHeaders : alignment=\u0027Center\u0027; autoSizeColumnWidth=true
+  values {판매.총매출금액} : backColor=\u0027minColor\u0027
+  columnFormatting {_측정값.총매출금액} : dataBars=\u0027#f1c4cc\u0027
+  stylePreset : name=\u0027BoldHeader\u0027
+################ PAGE 제품별
+=== actionButton  x=0 y=0 w=100 h=40
+  icon {default} : shapeType=\u0027back\u0027
+  visualLink : show=true; type=\u0027Back\u0027
+=== pageNavigator  x=50 y=13 w=317 h=55
+  pages {ReportSection80c075a7998fcef4e74c} : showPage=false
+  pages {ReportSection60b7a0d5dea089355b10} : showPage=false
+  pages {ReportSectionecde882fa364af3925e5} : showPage=false
+  pages {ReportSection47024ab82e2523bf61ef} : showPage=false
+  pages {ReportSection03ff61488ebcaff7aad0} : showPage=false
+  pages {ReportSection4cdf73bd1e3809af4aee} : showPage=false
+  pages {3985a885916ee28b8021} : showPage=false
+  pages {3b050e4347be60cce746} : showPage=false
+  pages {d72f782aa22ec904e6ee} : showPage=false
+  pages {7b33cd3202d56944186a} : showPage=false
+  pages {399b73a59d9a2de50956} : showPage=false
+  pages {ReportSection066c30b69758c874bcd4} : showPage=false
+  pages {a6494a56e6d7917a2bde} : showPage=false
+  pages {bdb17d6016b6246d0965} : showPage=false
+  pages {2e87b72a90e642032805} : showPage=false
+  pages {ed7a5b824357323aa289} : showPage=false
+  pages {31a297eba3007bc906a9} : showPage=false
+  pages {5691ad06420004513e0d} : showPage=false
+  pages {d1ca358516c9f8ae64d3} : showPage=false
+  pages {e8a2cd70e6c70294470d} : showPage=false
+  pages {89694a77c224817b5681} : showPage=false
+  pages : showHiddenPages=false
+=== slicer  x=743 y=13 w=184 h=68
+  [field] Values: DimDate.연도
+  data : mode=\u0027Dropdown\u0027
+  selection : selectAllCheckboxEnabled=true
+  general : filter=\u00272024\u0027
+  header : textSize=10D
+  border : show=true; color=Theme0(-0.3)
+=== slicer  x=944 y=13 w=146 h=68
+  [field] Values: DimDate.월
+  data : mode=\u0027Dropdown\u0027
+  selection : selectAllCheckboxEnabled=true
+  general : filter=\u002701\u0027
+  header : textSize=10D
+  border : show=true; color=Theme0(-0.3)
+=== pivotTable  x=10 y=143 w=1260 h=545
+  [field] Columns: DimDate.연도, DimDate.월
+  [field] Rows: 분류.분류명, 제품분류.제품분류명, 제품.제품명
+  [field] Values: 판매.총매출금액
+  grid : textSize=12D
+  columnHeaders : titleAlignment=\u0027Center\u0027; alignment=\u0027Center\u0027; autoSizeColumnWidth=true
+  columnWidth {월} : value=112.04238319066064D
+  columnWidth {월} : value=112.04238849006393D
+  columnWidth {월} : value=103D
+  columnWidth {월} : value=136.34536753875682D
+  columnWidth {연도} : value=81.25212175508034D
+  columnWidth {분류.분류명} : value=341D
+  columnWidth {월} : value=39D
+  columnWidth {월} : value=39D
+  columnWidth {월} : value=39D
+  columnWidth {월} : value=39D
+  columnWidth {월} : value=39D
+  columnWidth {월} : value=39D
+  columnWidth {월} : value=39D
+  columnWidth {월} : value=39D
+  columnWidth {월} : value=39D
+  columnWidth {연도} : value=52D
+  columnWidth {채널명} : value=55D
+  columnWidth {채널명} : value=40D
+  columnWidth {채널명} : value=55D
+  columnWidth {채널명} : value=70D
+  columnWidth {채널명} : value=40D
+  columnWidth {채널명} : value=55D
+  columnWidth {채널명} : value=40D
+  columnWidth {채널명} : value=55D
+  columnWidth {채널명} : value=70D
+  columnWidth {채널명} : value=40D
+  columnWidth {채널명} : value=55D
+  columnWidth {채널명} : value=40D
+  columnWidth {채널명} : value=55D
+  columnWidth {채널명} : value=70D
+  columnWidth {채널명} : value=40D
+  columnWidth {월} : value=39D
+  columnWidth {월} : value=39D
+  columnWidth {월} : value=39D
+  columnWidth {월} : value=52D
+  values {판매.총매출금액} : backColor=\u0027minColor\u0027
+  values {판매.총매출금액} : 
+  stylePreset : name=\u0027BoldHeader\u0027

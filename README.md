@@ -39,7 +39,7 @@ v1 초안(일부 단계 생략)은 삭제했습니다. 필요하면 git 기록�
    ```powershell
    powershell -ExecutionPolicy Bypass -File .\tools\build_docx_v2.ps1
    ```
-   `done pages=78` 같은 메시지가 나오면 `PowerBI_매출분석_따라하기_교안_v2.pdf`와 `.docx`가 새로 만들어진 것입니다.
+   `done pages=81` 같은 메시지가 나오면 `PowerBI_매출분석_따라하기_교안_v2.pdf`와 `.docx`가 새로 만들어진 것입니다.
 6. 올리기:
    ```powershell
    git add -A

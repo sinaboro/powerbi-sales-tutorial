@@ -82,20 +82,25 @@ function Add-H1([string]$txt) {
 
 function Add-Box([string]$txt, [int]$bg, [int]$bar, [int]$lbCol, [string]$label) {
   Reset-Fmt
-  $p = $sel.ParagraphFormat
-  $p.LeftIndent = 10; $p.RightIndent = 4; $p.SpaceBefore = 6; $p.SpaceAfter = 8; $p.KeepTogether = $true
-  $p.Shading.BackgroundPatternColor = $bg
-  $p.Borders.Item(-2).LineStyle = 1; $p.Borders.Item(-2).LineWidth = 36; $p.Borders.Item(-2).Color = $bar
-  $p.Borders.Item(-1).LineStyle = 1; $p.Borders.Item(-1).LineWidth = 2; $p.Borders.Item(-1).Color = $bg
-  $p.Borders.Item(-3).LineStyle = 1; $p.Borders.Item(-3).LineWidth = 2; $p.Borders.Item(-3).Color = $bg
-  $p.Borders.Item(-4).LineStyle = 1; $p.Borders.Item(-4).LineWidth = 2; $p.Borders.Item(-4).Color = $bg
-  $p.Borders.DistanceFromLeft = 8; $p.Borders.DistanceFromTop = 5; $p.Borders.DistanceFromBottom = 5; $p.Borders.DistanceFromRight = 6
   $sel.Font.Size = 10
   $sel.Font.Bold = $true; $sel.Font.Color = $lbCol; $sel.TypeText($label + '   ')
   $sel.Font.Bold = $false; $sel.Font.Color = $text
   $sel.TypeText($txt)
+  # 글을 넣은 뒤 그 문단에 직접 서식을 준다 (Selection.ParagraphFormat은 가끔 통째로 무시됨)
+  Format-BoxPara $sel.Paragraphs.Item(1) $bg $bar
   $sel.TypeParagraph()
   Reset-Fmt; Clear-Borders
+}
+
+function Format-BoxPara($p, [int]$bg, [int]$bar) {
+  $p.LeftIndent = 10; $p.RightIndent = 4; $p.SpaceBefore = 6; $p.SpaceAfter = 8; $p.KeepTogether = $true
+  $p.Shading.BackgroundPatternColor = $bg
+  $p.Borders.Item(-2).LineStyle = 1; $p.Borders.Item(-2).LineWidth = 36; $p.Borders.Item(-2).Color = $bar
+  # 위·아래·오른쪽은 배경색과 같은 여백용 선
+  foreach ($bi in -1, -3, -4) {
+    try { $b = $p.Borders.Item($bi); $b.LineStyle = 1; $b.LineWidth = 2; $b.Color = $bg } catch {}
+  }
+  $p.Borders.DistanceFromLeft = 8; $p.Borders.DistanceFromTop = 5; $p.Borders.DistanceFromBottom = 5; $p.Borders.DistanceFromRight = 6
 }
 
 function Add-Code([string[]]$code) {
@@ -287,6 +292,17 @@ while ($i -lt $lines.Count) {
 
 # Re-apply section heading styles (a following table can reset the heading paragraph to Normal)
 foreach ($h in $script:heads) { if ($h[0].Paragraphs.Item(1).Style.NameLocal -ne $doc.Styles.Item($h[1]).NameLocal) { $h[0].Paragraphs.Item(1).Style = $doc.Styles.Item($h[1]) } }
+
+# Re-check TIP/주의/개념 boxes: Word occasionally drops a box's paragraph format, so paint it again
+$boxCol = @{ 'TIP' = @($tipBg, $tipBar); '주의' = @($warnBg, $warnBar); '개념' = @($conBg, $conBar) }
+$fixed = 0
+foreach ($bp in $doc.Paragraphs) {
+  $bt = $bp.Range.Text
+  if ($bt -match '^(TIP|주의|개념)   ' -and ($bp.Shading.BackgroundPatternColor -lt 0 -or $bp.LeftIndent -ne 10)) {
+    $c = $boxCol[$matches[1]]; Format-BoxPara $bp $c[0] $c[1]; $fixed++
+  }
+}
+if ($fixed) { Write-Output "re-painted boxes: $fixed" }
 
 # ---- Header / footer ----
 $sec = $doc.Sections.Item(1)

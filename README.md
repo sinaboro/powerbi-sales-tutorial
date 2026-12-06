@@ -6,19 +6,17 @@
 
 | 경로 | 내용 |
 |---|---|
-| `PowerBI_매출분석_따라하기_교안_v2.pdf` / `.docx` | **교안 v2 (최신, 76쪽)**. Power BI Desktop 2.160 기준, 4개 페이지 전 과정 |
-| `content_v2.txt` | v2 교안 원고 (build_docx_v2.ps1 마크업). 수정은 이 파일에서 |
-| `PowerBI_매출분석_따라하기_교안.pdf` / `.docx` | 교안 v1 (일부 단계 생략, 참고용) |
-| `content.txt` | v1 교안 원고 (build_docx.ps1 마크업) |
-| `images/` | v1 교안에 쓴 캡처 |
-| `images2/` | v2 교안용 단계별 캡처 01~109 (빨간 박스와 번호 표시) |
-| `따라하기_매출분석.pbix` | v2 캡처를 위해 처음부터 다시 만든 실습 파일 (진행 중) |
-| `tools/build_docx.ps1` | content.txt를 Word COM으로 docx/pdf로 변환 (v1) |
+| `PowerBI_매출분석_따라하기_교안_v2.pdf` / `.docx` | **교안 (76쪽)**. Power BI Desktop 2.160 기준, 4개 페이지 전 과정 |
+| `content_v2.txt` | 교안 원고 (build_docx_v2.ps1 마크업). 수정은 이 파일에서 |
+| `images2/` | 교안용 단계별 캡처 01~109 (빨간 박스와 번호 표시) |
+| `따라하기_매출분석.pbix` | 캡처를 위해 처음부터 다시 만든 실습 파일 |
 | `tools/build_docx_v2.ps1` | content_v2.txt + images2를 docx/pdf로 변환 (v2). 실행: `& .\tools\build_docx_v2.ps1` |
 | `tools/shot.ps1` | Power BI 창 캡처와 빨간 박스/번호 표시 |
 | `tools/format_dump.txt` | 완성_매출분석.pbix의 시각적 개체별 위치·크기·서식 사양 |
 
-## 교안 마크업 (content.txt)
+v1 초안(일부 단계 생략)은 삭제했습니다. 필요하면 git 기록에서 되살릴 수 있습니다.
+
+## 교안 마크업 (content_v2.txt)
 
 `TITLE|제목|부제`, `#`/`##`/`###` 제목, `IMG|파일|너비cm|캡션`, `> 팁`, `!! 주의`, `CODE … END`, `TABLE` 다음에 `|`로 구분한 행, `PAGEBREAK`, ①~⑩로 시작하는 단계.
 
@@ -32,6 +30,7 @@
 - [x] v2 원고(content_v2.txt) 작성, 캡처 번호 배지와 본문 단계 번호(①②…) 일치시킴
 - [x] Claude 창이 겹쳐 찍힌 캡처 9장(30, 37, 37a, 40, 44, 46, 63, 75, 86) 재촬영
 - [x] v2 docx/pdf 생성 (76쪽)
+- [x] 전체 쪽 검토 후 수정: DimDate 수식(월주 삭제), [축 정렬]→[기준 정렬], 슬라이서 테두리 단계, 부록 쪽 나눔, 캡처 03 재촬영
 
 ## v2 교안에 넣을 주의 사항
 

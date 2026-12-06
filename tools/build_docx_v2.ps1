@@ -28,6 +28,7 @@ $band   = 0xFBF7F4   # #F4F7FB  table banding
 $tipBg  = 0xFBF4EE; $tipBar = $blue;     $tipLb = $blue
 $warnBg = 0xE8F6FF; $warnBar = 0x1E8AE0; $warnLb = 0x0A65B9   # #FFF6E8 / #E08A1E / #B9650A
 $codeBg = 0xFAF7F5; $codeBar = 0xA8978A
+$conBg  = 0xF2F8EE; $conBar = 0x6A9E2E; $conLb = 0x4F7A1E   # #EEF8F2 / #2E9E6A / #1E7A4F  concept box
 $auto   = -16777216
 
 # ---- Styles (built-in ids: -1 Normal, -2 H1, -3 H2, -4 H3, -20 TOC1) ----
@@ -256,6 +257,7 @@ while ($i -lt $lines.Count) {
   if ($ln.StartsWith('IMG|')) { $p = $ln.Split('|'); Add-Image $p[1] ([double]$p[2]) $p[3]; $i++; continue }
   if ($ln.StartsWith('> '))   { Add-Box $ln.Substring(2) $tipBg $tipBar $tipLb 'TIP'; $i++; continue }
   if ($ln.StartsWith('!! '))  { Add-Box $ln.Substring(3) $warnBg $warnBar $warnLb '주의'; $i++; continue }
+  if ($ln.StartsWith('?? '))  { Add-Box $ln.Substring(3) $conBg $conBar $conLb '개념'; $i++; continue }
   if ($ln -eq 'CODE') {
     $code = @(); $i++
     while ($lines[$i] -ne 'END') { $code += $lines[$i]; $i++ }

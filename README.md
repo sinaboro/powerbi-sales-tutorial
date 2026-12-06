@@ -12,9 +12,43 @@
 | `따라하기_매출분석.pbix` | 캡처를 위해 처음부터 다시 만든 실습 파일 |
 | `tools/build_docx_v2.ps1` | content_v2.txt + images2를 docx/pdf로 변환 (v2). 실행: `& .\tools\build_docx_v2.ps1` |
 | `tools/shot.ps1` | Power BI 창 캡처와 빨간 박스/번호 표시 |
+| `tools/capture_commands.txt` | 캡처별로 마지막에 쓴 shot.ps1 좌표 (65장분, 다시 찍을 때 참고) |
+| `tools/pdfpng.ps1` | PDF 쪽을 PNG로 렌더링 (빌드 결과 확인용) |
+| `tools/sheet.ps1` | images2 캡처 여러 장을 한 장의 모음 이미지로 |
+| `tools/cap.ps1`, `pair.ps1`, `flat.ps1`, `front.ps1` | 캡처 보조 스크립트 (영역 캡처, 나란히 붙이기, 창 앞으로 가져오기) |
 | `tools/format_dump.txt` | 완성_매출분석.pbix의 시각적 개체별 위치·크기·서식 사양 |
+| `tools/formula_utf8.txt` | 교안에 쓰인 DAX/M 수식 모음 |
 
 v1 초안(일부 단계 생략)은 삭제했습니다. 필요하면 git 기록에서 되살릴 수 있습니다.
+
+## 수정하는 방법
+
+필요한 것: Windows, Microsoft Word(데스크톱), Git. 캡처를 다시 찍을 때만 Power BI Desktop이 필요합니다.
+
+1. 저장소 받기 (처음 한 번)
+   ```powershell
+   git clone https://github.com/sinaboro/powerbi-sales-tutorial.git
+   cd powerbi-sales-tutorial
+   ```
+   이미 받아 둔 PC라면 `git pull`로 최신 상태로 맞춥니다.
+2. 본문 고치기: `content_v2.txt`를 메모장이나 VS Code에서 **UTF-8로** 열어 고칩니다. 마크업은 아래 「교안 마크업」 참고.
+3. 캡처 바꾸기: `images2/`의 같은 이름 PNG를 새 그림으로 덮어씁니다. 새 그림을 넣으려면 파일을 추가하고 원고에 `IMG|파일명.png|너비cm|캡션` 줄을 넣습니다.
+4. 디자인(글꼴·색·표·머리글) 바꾸기: `tools/build_docx_v2.ps1` 위쪽의 `Palette`, `Styles` 부분을 고칩니다. 경로는 스크립트 위치 기준이라 어느 폴더에 받아도 그대로 동작합니다.
+5. PDF/Word 다시 만들기 (저장소 폴더에서, 1~3분):
+   ```powershell
+   powershell -ExecutionPolicy Bypass -File .\tools\build_docx_v2.ps1
+   ```
+   `done pages=78` 같은 메시지가 나오면 `PowerBI_매출분석_따라하기_교안_v2.pdf`와 `.docx`가 새로 만들어진 것입니다.
+6. 올리기:
+   ```powershell
+   git add -A
+   git commit -m "수정 내용 요약"
+   git push
+   ```
+
+> 빌드 스크립트가 오류로 멈추면 작업 관리자에서 남아 있는 `WINWORD.EXE`(창 없음)를 끝낸 뒤 다시 실행하세요.
+>
+> 실습 데이터(매출현황.xlsx, 연도별 폴더, Map, 완성_매출분석.pbix)와 원본 교재 PDF는 공개 저장소라 올리지 않았습니다. 학원 실습 폴더 「(202612) Power BI 심화」에 있습니다.
 
 ## 교안 마크업 (content_v2.txt)
 

@@ -1,5 +1,5 @@
 ﻿$ErrorActionPreference = 'Stop'
-$root = "C:\Users\user\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\e4ac0e07-2f03-4163-9ccc-18655d6b30c8\d1d20c1f-afeb-4209-a1e2-17b61d1d04cf\scratch-2026-12-05-dec2dd"
+$root = Split-Path -Parent $PSScriptRoot   # repository folder (this script lives in tools\)
 $lines = Get-Content "$root\content_v2.txt" -Encoding UTF8
 $outDocx = "$root\PowerBI_매출분석_따라하기_교안_v2.docx"
 $outPdf  = "$root\PowerBI_매출분석_따라하기_교안_v2.pdf"

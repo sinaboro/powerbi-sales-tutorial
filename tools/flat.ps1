@@ -1,4 +1,4 @@
-﻿$sp="C:\Users\user\AppData\Local\Temp\claude\s\759818144030\scratchpad\pbix\Report\definition\pages"
+﻿param([string]$sp = ".\pbix\Report\definition\pages")   # pages folder of a PBIP/extracted report
 $order=@("e16ddc885abbd1215950","1dcf645ae08ace794337","cf92ce31b7eb2df63386","1a1dec2a4d91d392cde5")
 function Val($e){
   if($null -eq $e){return ''}
@@ -37,5 +37,5 @@ foreach($p in $order){
     }
   }
 }
-$out | Out-File "C:\Users\user\AppData\Local\Temp\claude\s\759818144030\scratchpad\format_dump.txt" -Encoding utf8
+$out | Out-File (Join-Path $PSScriptRoot "format_dump.txt") -Encoding utf8
 "lines: $($out.Count)"

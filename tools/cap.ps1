@@ -18,7 +18,7 @@ $r=New-Object PW+RECT; [PW]::GetWindowRect($hwnd,[ref]$r) | Out-Null
 $ww=$r.R-$r.L; $wh=$r.B-$r.T
 $full=New-Object Drawing.Bitmap $ww,$wh
 $g=[Drawing.Graphics]::FromImage($full); $dc=$g.GetHdc(); [PW]::PrintWindow($hwnd,$dc,2) | Out-Null; $g.ReleaseHdc($dc); $g.Dispose()
-$out = "C:\Users\user\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\e4ac0e07-2f03-4163-9ccc-18655d6b30c8\d1d20c1f-afeb-4209-a1e2-17b61d1d04cf\scratch-2026-12-05-dec2dd\images"
+$out = Join-Path (Split-Path -Parent $PSScriptRoot) "images2"
 New-Item -ItemType Directory -Force $out | Out-Null
 # window origin offset (maximized windows have negative L/T)
 $ox=-$r.L; $oy=-$r.T

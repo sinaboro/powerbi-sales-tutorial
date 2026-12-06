@@ -1,0 +1,16 @@
+DimDate = ADDCOLUMNS(
+    CALENDAR(DATE(2021,01,01), DATE(2024,12,31)),
+    "연도", FORMAT([Date], "yyyy"),
+    "분기", "Q" & FORMAT([Date], "q"),	
+    "연월", FORMAT([Date], "yyyy-mm"),
+    "월No", MONTH([Date]),
+    "월", FORMAT([Date], "mm"),
+    "월(영문)", FORMAT([Date], "mmm"),
+    "일No", DAY([Date]),
+    "일", FORMAT([Date], "dd"),
+    "요일(영문)", FORMAT([Date], "ddd"),
+    "요일(한글)", FORMAT([Date], "aaa"),
+    "요일No", WEEKDAY([Date], 2),
+    "주", WEEKNUM([Date],2)
+    )
+

@@ -29,6 +29,7 @@ $tipBg  = 0xFBF4EE; $tipBar = $blue;     $tipLb = $blue
 $warnBg = 0xE8F6FF; $warnBar = 0x1E8AE0; $warnLb = 0x0A65B9   # #FFF6E8 / #E08A1E / #B9650A
 $codeBg = 0xFAF7F5; $codeBar = 0xA8978A
 $conBg  = 0xF2F8EE; $conBar = 0x6A9E2E; $conLb = 0x4F7A1E   # #EEF8F2 / #2E9E6A / #1E7A4F  concept box
+$purBg  = 0xFBF0F4; $purBar = 0x9B4F7A; $purLb = 0x7A3A5E   # #F4F0FB / #7A4F9B / #5E3A7A  purpose box (목적)
 $auto   = -16777216
 
 # ---- Styles (built-in ids: -1 Normal, -2 H1, -3 H2, -4 H3, -20 TOC1) ----
@@ -113,6 +114,7 @@ function Add-Code([string[]]$code) {
     $p.Borders.DistanceFromLeft = 8
     $sel.Font.Name = 'Consolas'; $sel.Font.Size = 9; $sel.Font.Color = 0x3A2A1A
     $t = $code[$k]; if ($t -eq '') { $t = ' ' }
+    if ($t.TrimStart().StartsWith('//')) { $sel.Font.Color = 0x4F7A3C }   # DAX 주석은 초록빛 회색
     $sel.TypeText($t)
     $sel.TypeParagraph()
   }
@@ -262,6 +264,7 @@ while ($i -lt $lines.Count) {
   if ($ln.StartsWith('IMG|')) { $p = $ln.Split('|'); Add-Image $p[1] ([double]$p[2]) $p[3]; $i++; continue }
   if ($ln.StartsWith('> '))   { Add-Box $ln.Substring(2) $tipBg $tipBar $tipLb 'TIP'; $i++; continue }
   if ($ln.StartsWith('!! '))  { Add-Box $ln.Substring(3) $warnBg $warnBar $warnLb '주의'; $i++; continue }
+  if ($ln.StartsWith('@@ '))  { Add-Box $ln.Substring(3) $purBg $purBar $purLb '목적'; $i++; continue }
   if ($ln.StartsWith('?? '))  { Add-Box $ln.Substring(3) $conBg $conBar $conLb '개념'; $i++; continue }
   if ($ln -eq 'CODE') {
     $code = @(); $i++
@@ -294,11 +297,11 @@ while ($i -lt $lines.Count) {
 foreach ($h in $script:heads) { if ($h[0].Paragraphs.Item(1).Style.NameLocal -ne $doc.Styles.Item($h[1]).NameLocal) { $h[0].Paragraphs.Item(1).Style = $doc.Styles.Item($h[1]) } }
 
 # Re-check TIP/주의/개념 boxes: Word occasionally drops a box's paragraph format, so paint it again
-$boxCol = @{ 'TIP' = @($tipBg, $tipBar); '주의' = @($warnBg, $warnBar); '개념' = @($conBg, $conBar) }
+$boxCol = @{ 'TIP' = @($tipBg, $tipBar); '주의' = @($warnBg, $warnBar); '개념' = @($conBg, $conBar); '목적' = @($purBg, $purBar) }
 $fixed = 0
 foreach ($bp in $doc.Paragraphs) {
   $bt = $bp.Range.Text
-  if ($bt -match '^(TIP|주의|개념)   ' -and ($bp.Shading.BackgroundPatternColor -lt 0 -or $bp.LeftIndent -ne 10)) {
+  if ($bt -match '^(TIP|주의|개념|목적)   ' -and ($bp.Shading.BackgroundPatternColor -lt 0 -or $bp.LeftIndent -ne 10)) {
     $c = $boxCol[$matches[1]]; Format-BoxPara $bp $c[0] $c[1]; $fixed++
   }
 }

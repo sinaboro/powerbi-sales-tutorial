@@ -84,7 +84,7 @@ else { $cx = 0; $cy = 0; $cw = $sw; $ch = [int](792*$f) }
 if ($cx + $cw -gt $sw) { $cw = $sw - $cx }; if ($cy + $ch -gt $sh) { $ch = $sh - $cy }
 $out = $bmp.Clone((New-Object Drawing.Rectangle $cx, $cy, $cw, $ch), $bmp.PixelFormat); $bmp.Dispose()
 if ($cw -gt $maxW) { $nw = $maxW; $nh = [int]($ch * $maxW / $cw); $b2 = New-Object Drawing.Bitmap $nw, $nh; $g2 = [Drawing.Graphics]::FromImage($b2); $g2.InterpolationMode = 'HighQualityBicubic'; $g2.DrawImage($out, 0, 0, $nw, $nh); $g2.Dispose(); $out.Dispose(); $out = $b2 }
-$dir = Join-Path (Split-Path -Parent $PSScriptRoot) "images3"   # repository images2 folder
+$dir = Join-Path (Split-Path -Parent $PSScriptRoot) "images3"   # 캡처 저장 폴더
 New-Item -ItemType Directory -Force $dir | Out-Null
 $out.Save("$dir\$name.png", [Drawing.Imaging.ImageFormat]::Png); $out.Dispose()
 "saved $name"
